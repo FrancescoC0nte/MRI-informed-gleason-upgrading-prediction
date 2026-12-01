@@ -66,7 +66,7 @@ Averaged over 50 random splits (70% train / 30% validation) on second-year ADC s
 
 ## Clinical Discussion & Limitations
 
- **Limited added value of whole-gland radiomics:** Integrating Mp-MRI radiomic features did not substantially outperform standard clinical markers in overall accuracy. This aligns with PCa biology: tumors are frequently multifocal with small-volume lesions, making whole-gland MRI signal extraction noisy.
+* **Limited added value of whole-gland radiomics:** Integrating Mp-MRI radiomic features did not substantially outperform standard clinical markers in overall accuracy. This aligns with PCa biology: tumors are frequently multifocal with small-volume lesions, making whole-gland MRI signal extraction noisy.
 * **Sample size constraints:** The modest sample size ($n \\le 147$ per sequence) limits the generalization power of high-dimensional models; larger patient groups are needed to fully unlock the predictive signal of radiomic features.
 * **Impact of velocity-based framing:** Introducing the `aggressiveness` target and pairing it with cost-sensitive ensemble learning proved to be the most effective strategy for maximizing sensitivity and catching fast-progressing patients early.
 
